@@ -69,10 +69,10 @@ theislab,Statistical_Learning,theislab/Statistical_Learning,2,0,0,0,FALSE,https:
 bbm-macros only provides bbm.sty; the bbm10.tfm metrics come from the
 separate bbm package, which caused lecture builds to fail in CI.",[![](https://github.com/theislab/Statistical_Learning/workflows/Build%20PDFs/badge.svg)](https://github.com/theislab/Statistical_Learning/actions/runs/26879260423)
 theislab,annbatch_paper,theislab/annbatch_paper,0,0,0,0,FALSE,https://github.com/theislab/annbatch_paper,NA,NA,NA
-theislab,annchain,theislab/annchain,0,0,0,0,FALSE,https://github.com/theislab/annchain,9c05b97e1411370d7275ba9341dae22e96b18789,"Merge pull request #21 from theislab/docs/notes-in-description
+theislab,annchain,theislab/annchain,0,0,2,0,FALSE,https://github.com/theislab/annchain,34e2001ffd01650fefff099deb7c2ca0b3e413c0,"Merge pull request #29 from theislab/core-0.8
 
-Docstrings: Notes folded into each step's description",[![](https://github.com/theislab/annchain/workflows/Check%20Build/badge.svg)](https://github.com/theislab/annchain/actions/runs/50276526264) [![](https://github.com/theislab/annchain/workflows/Test/badge.svg)](https://github.com/theislab/annchain/actions/runs/50276526248)
-theislab,annchain-core,theislab/annchain-core,1,0,8,0,FALSE,https://github.com/theislab/annchain-core,6b6812ab30385b5a2b84ba4221403aa20ef5e97f,"stream backed reads, bound pca memory by the stored chunk (#13)",[![](https://github.com/theislab/annchain-core/workflows/Check%20Build/badge.svg)](https://github.com/theislab/annchain-core/actions/runs/46926505562) [![](https://github.com/theislab/annchain-core/workflows/Test/badge.svg)](https://github.com/theislab/annchain-core/actions/runs/46926505488)
+Needs annchain-core 0.8",[![](https://github.com/theislab/annchain/workflows/Check%20Build/badge.svg)](https://github.com/theislab/annchain/actions/runs/50398854870) [![](https://github.com/theislab/annchain/workflows/Test/badge.svg)](https://github.com/theislab/annchain/actions/runs/50398854797)
+theislab,annchain-core,theislab/annchain-core,1,0,11,0,FALSE,https://github.com/theislab/annchain-core,6b6812ab30385b5a2b84ba4221403aa20ef5e97f,"stream backed reads, bound pca memory by the stored chunk (#13)",[![](https://github.com/theislab/annchain-core/workflows/Check%20Build/badge.svg)](https://github.com/theislab/annchain-core/actions/runs/46926505562) [![](https://github.com/theislab/annchain-core/workflows/Test/badge.svg)](https://github.com/theislab/annchain-core/actions/runs/46926505488)
 theislab,anndata2ri,theislab/anndata2ri,154,5,1,20,FALSE,https://github.com/theislab/anndata2ri,46ebc12bc607bfe1bed462b28c4268dfd19a1981,"chore(deps): bump https://github.com/biomejs/pre-commit from v2.6.9 to 2.6.10 in the pre-commit group (#331)
 
 Signed-off-by: dependabot[bot] <support@github.com>
@@ -113,7 +113,7 @@ theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/c
 - Interface: the sidebar's anchor chosen at once, clicks kept across a redraw under the press, focus without Firefox's late scroll, ""GitHub sync…"" usable during a background sync, the chat bar's notice kept.
 - Plotly: drawing yields to the page between steps, box outlier records precomputed.
 - Service worker: one registration per version, none while another version controls the page.
-- Tests: one run helper waits for a run's own result, actions waited for before reading, frame comparisons only through the settled helper, real-clock contracts on virtual time, test disks refuse removing an open file, readers at rest in fixtures.",[![](https://github.com/theislab/cellucid/workflows/R%20object%20drift/badge.svg)](https://github.com/theislab/cellucid/actions/runs/50005033070) [![](https://github.com/theislab/cellucid/workflows/Web%20app%20tests/badge.svg)](https://github.com/theislab/cellucid/actions/runs/50216626492)
+- Tests: one run helper waits for a run's own result, actions waited for before reading, frame comparisons only through the settled helper, real-clock contracts on virtual time, test disks refuse removing an open file, readers at rest in fixtures.",[![](https://github.com/theislab/cellucid/workflows/R%20object%20drift/badge.svg)](https://github.com/theislab/cellucid/actions/runs/50005033070) [![](https://github.com/theislab/cellucid/workflows/Web%20app%20tests/badge.svg)](https://github.com/theislab/cellucid/actions/runs/50437115768)
 theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/cellucid,6b24802d203e1260c6aec9050cb70ace9fee4a07,Fix,[![](https://github.com/theislab/cellucid/workflows/GL%20probe/badge.svg)](https://github.com/theislab/cellucid/actions/runs/39646038155)
 theislab,cellucid-annotation,theislab/cellucid-annotation,0,0,0,0,FALSE,https://github.com/theislab/cellucid-annotation,39456f89c16182dc9e55ec7da75d39252b9d2646,Fix,[![](https://github.com/theislab/cellucid-annotation/workflows/Template%20Tests/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/43434022669) [![](https://github.com/theislab/cellucid-annotation/workflows/Validate%20Annotation%20Files/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/43434022697)
 theislab,cellucid-datasets,theislab/cellucid-datasets,0,0,0,0,FALSE,https://github.com/theislab/cellucid-datasets,ba374e5dbc73e5393944e9b3f7d672868f63d87e,"Cellucid sample datasets: Cellucid-ready AnnData Zarr stores, the 10k PBMC counts, their catalog, session presets and build scripts",[![](https://github.com/theislab/cellucid-datasets/workflows/Dataset%20contracts/badge.svg)](https://github.com/theislab/cellucid-datasets/actions/runs/49924913505)
@@ -134,7 +134,7 @@ theislab,consensus-clustering-evaluation,theislab/consensus-clustering-evaluatio
 theislab,countae,theislab/countae,1,2,0,0,FALSE,https://github.com/theislab/countae,NA,NA,NA
 theislab,covid-perturbation,theislab/covid-perturbation,4,1,0,0,FALSE,https://github.com/theislab/covid-perturbation,NA,NA,NA
 theislab,covid_macrophages_integration,theislab/covid_macrophages_integration,2,3,0,5,FALSE,https://github.com/theislab/covid_macrophages_integration,NA,NA,NA
-theislab,cpa,theislab/cpa,160,3,23,36,FALSE,https://github.com/theislab/cpa,NA,NA,NA
+theislab,cpa,theislab/cpa,161,3,23,37,FALSE,https://github.com/theislab/cpa,NA,NA,NA
 theislab,cpa-reproducibility,theislab/cpa-reproducibility,17,1,1,4,FALSE,https://github.com/theislab/cpa-reproducibility,NA,NA,NA
 theislab,cross_system_integration,theislab/cross_system_integration,14,1,15,2,FALSE,https://github.com/theislab/cross_system_integration,NA,NA,NA
 theislab,dali,theislab/dali,0,5,0,1,FALSE,https://github.com/theislab/dali,NA,NA,NA
@@ -148,7 +148,7 @@ theislab,diffxpy,theislab/diffxpy,204,0,108,21,FALSE,https://github.com/theislab
 theislab,diffxpy_tutorials,theislab/diffxpy_tutorials,11,6,4,2,FALSE,https://github.com/theislab/diffxpy_tutorials,NA,NA,NA
 theislab,disent,theislab/disent,6,1,0,0,FALSE,https://github.com/theislab/disent,NA,NA,NA
 theislab,edgepy,theislab/edgepy,0,2,0,0,FALSE,https://github.com/theislab/edgepy,NA,NA,NA
-theislab,ehrapy,theislab/ehrapy,376,2,6,55,FALSE,https://github.com/theislab/ehrapy,fe0d51c52a9f4b9bb7955805dfc62e85b7dcde2f,"Bump astral-sh/setup-uv from 10.4.0 to 10.4.2 in the actions-deps group (#1235)
+theislab,ehrapy,theislab/ehrapy,376,2,7,55,FALSE,https://github.com/theislab/ehrapy,fe0d51c52a9f4b9bb7955805dfc62e85b7dcde2f,"Bump astral-sh/setup-uv from 10.4.0 to 10.4.2 in the actions-deps group (#1235)
 
 Bumps the actions-deps group with 1 update: [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv).
 
@@ -173,7 +173,7 @@ theislab,ehrapy-datasets,theislab/ehrapy-datasets,5,0,4,2,FALSE,https://github.c
 theislab,ehrapy-reproducibility,theislab/ehrapy-reproducibility,5,0,1,0,FALSE,https://github.com/theislab/ehrapy-reproducibility,NA,NA,NA
 theislab,ehrapy-site,theislab/ehrapy-site,1,1,0,0,FALSE,https://github.com/theislab/ehrapy-site,NA,NA,NA
 theislab,ehrapy-tutorials,theislab/ehrapy-tutorials,9,1,0,2,FALSE,https://github.com/theislab/ehrapy-tutorials,NA,NA,NA
-theislab,ehrdata,theislab/ehrdata,16,1,5,8,FALSE,https://github.com/theislab/ehrdata,59353c4d7f52684476c945fd67f720da19fb5630,"Bump astral-sh/setup-uv from 10.4.0 to 10.4.2 in the actions-deps group (#378)
+theislab,ehrdata,theislab/ehrdata,16,1,6,8,FALSE,https://github.com/theislab/ehrdata,59353c4d7f52684476c945fd67f720da19fb5630,"Bump astral-sh/setup-uv from 10.4.0 to 10.4.2 in the actions-deps group (#378)
 
 Bumps the actions-deps group with 1 update: [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv).
 
@@ -207,7 +207,7 @@ theislab,gastrulation_analysis,theislab/gastrulation_analysis,10,2,0,1,FALSE,htt
 theislab,geome,theislab/geome,17,1,9,5,FALSE,https://github.com/theislab/geome,698d36d1beaa83d62574e26b86a3dff0f175ddb9,"Merge pull request #70 from theislab/dependabot/github_actions/actions-deps-2514a98571
 
 Bump astral-sh/setup-uv from 9.0.0 to 10.0.1 in the actions-deps group",[![](https://github.com/theislab/geome/workflows/Check%20Build/badge.svg)](https://github.com/theislab/geome/actions/runs/32635909908) [![](https://github.com/theislab/geome/workflows/Test/badge.svg)](https://github.com/theislab/geome/actions/runs/49469113035)
-theislab,gh-dashboard,theislab/gh-dashboard,8,1,1,0,FALSE,https://github.com/theislab/gh-dashboard,502e797d4bcb0cea27d042e8b7216e6a122b6d95,[status] 2026-12-17 12:10:44 UTC,[![](https://github.com/theislab/gh-dashboard/workflows/Render%20Status/badge.svg)](https://github.com/theislab/gh-dashboard/actions/runs/50291210659)
+theislab,gh-dashboard,theislab/gh-dashboard,8,1,1,0,FALSE,https://github.com/theislab/gh-dashboard,c6963f5924b61cd73ccf69574308dd8e9b79ef36,[status] 2026-12-18 12:10:47 UTC,[![](https://github.com/theislab/gh-dashboard/workflows/Render%20Status/badge.svg)](https://github.com/theislab/gh-dashboard/actions/runs/50484895107)
 theislab,graph_abstraction,theislab/graph_abstraction,27,2,0,10,FALSE,https://github.com/theislab/graph_abstraction,NA,NA,NA
 theislab,graphcompass,theislab/graphcompass,39,1,5,2,FALSE,https://github.com/theislab/graphcompass,NA,NA,NA
 theislab,greatpy,theislab/greatpy,17,2,5,2,FALSE,https://github.com/theislab/greatpy,NA,NA,NA
@@ -288,7 +288,7 @@ theislab,organoid_dexamethasone_stimulation,theislab/organoid_dexamethasone_stim
 theislab,paga,theislab/paga,250,8,24,34,FALSE,https://github.com/theislab/paga,NA,NA,NA
 theislab,pancreas-targeted_pharmacology,theislab/pancreas-targeted_pharmacology,1,5,1,2,FALSE,https://github.com/theislab/pancreas-targeted_pharmacology,NA,NA,NA
 theislab,pancreatic-endocrinogenesis,theislab/pancreatic-endocrinogenesis,8,1,0,7,FALSE,https://github.com/theislab/pancreatic-endocrinogenesis,NA,NA,NA
-theislab,paperbee,theislab/paperbee,140,1,14,18,FALSE,https://github.com/theislab/paperbee,NA,NA,NA
+theislab,paperbee,theislab/paperbee,140,1,15,19,FALSE,https://github.com/theislab/paperbee,NA,NA,NA
 theislab,pdac_analysis,theislab/pdac_analysis,0,1,0,0,FALSE,https://github.com/theislab/pdac_analysis,NA,NA,NA
 theislab,pertpy-reproducibility,theislab/pertpy-reproducibility,8,2,0,3,FALSE,https://github.com/theislab/pertpy-reproducibility,NA,NA,NA
 theislab,perturbation-metrics,theislab/perturbation-metrics,10,1,1,0,FALSE,https://github.com/theislab/perturbation-metrics,NA,NA,NA
@@ -298,7 +298,7 @@ theislab,prophet-reproducibility,theislab/prophet-reproducibility,0,3,0,0,FALSE,
 theislab,pseudodynamics,theislab/pseudodynamics,40,5,0,6,FALSE,https://github.com/theislab/pseudodynamics,NA,NA,NA
 theislab,quicat,theislab/quicat,2,0,0,0,FALSE,https://github.com/theislab/quicat,NA,NA,NA
 theislab,quicat_reproducibility,theislab/quicat_reproducibility,0,1,0,0,FALSE,https://github.com/theislab/quicat_reproducibility,NA,NA,NA
-theislab,rapids-singlecell-reproducibility,theislab/rapids-singlecell-reproducibility,1,0,2,1,FALSE,https://github.com/theislab/rapids-singlecell-reproducibility,0c6aacf9f8be93349d8869a40a867565d34e3ce1,Diagnose equivalence failures,[![](https://github.com/theislab/rapids-singlecell-reproducibility/workflows/.github/workflows/gpu-equivalence.yml/badge.svg)](https://github.com/theislab/rapids-singlecell-reproducibility/actions/runs/30712552099)
+theislab,rapids-singlecell-reproducibility,theislab/rapids-singlecell-reproducibility,1,0,0,1,FALSE,https://github.com/theislab/rapids-singlecell-reproducibility,0c6aacf9f8be93349d8869a40a867565d34e3ce1,Diagnose equivalence failures,[![](https://github.com/theislab/rapids-singlecell-reproducibility/workflows/.github/workflows/gpu-equivalence.yml/badge.svg)](https://github.com/theislab/rapids-singlecell-reproducibility/actions/runs/30712552099)
 theislab,regvelo,theislab/regvelo,204,3,1,25,FALSE,https://github.com/theislab/regvelo,1ff9ba430efbda0b4db1ea59ae86b1724bcc011d,"Merge pull request #98 from emmaaer/main
 
 Major fix to GRN regulon computation and plotting",[![](https://github.com/theislab/regvelo/workflows/regvelo/badge.svg)](https://github.com/theislab/regvelo/actions/runs/50156265488)
@@ -323,7 +323,7 @@ shields.io looks up the project by its case-sensitive slug, so
 ""scConcept"" reported ""no finished builds"" instead of the real status.
 
 Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>",[![](https://github.com/theislab/scConcept/workflows/Check%20Build/badge.svg)](https://github.com/theislab/scConcept/actions/runs/38800644113) [![](https://github.com/theislab/scConcept/workflows/Test/badge.svg)](https://github.com/theislab/scConcept/actions/runs/49468547324)
-theislab,scConcept_rep,theislab/scConcept_rep,2,0,2,1,FALSE,https://github.com/theislab/scConcept_rep,7268a837547332e0c63f410aa4e59fe681559520,init from template,[![](https://github.com/theislab/scConcept_rep/workflows/Test/badge.svg)](https://github.com/theislab/scConcept_rep/actions/runs/23104177683)
+theislab,scConcept_rep,theislab/scConcept_rep,2,0,2,1,FALSE,https://github.com/theislab/scConcept_rep,NA,NA,NA
 theislab,scPDAC,theislab/scPDAC,4,0,1,1,FALSE,https://github.com/theislab/scPDAC,0d096e9df92e6f9e41fd06686d3310b3f5ddf1fe,add gmm uncert est  on performances.md,[![](https://github.com/theislab/scPDAC/workflows/Check%20Build/badge.svg)](https://github.com/theislab/scPDAC/actions/runs/41943541209) [![](https://github.com/theislab/scPDAC/workflows/Test/badge.svg)](https://github.com/theislab/scPDAC/actions/runs/49468575539)
 theislab,scPoli_legacy,theislab/scPoli_legacy,5,4,0,0,FALSE,https://github.com/theislab/scPoli_legacy,NA,NA,NA
 theislab,scPoli_reproduce,theislab/scPoli_reproduce,25,2,2,3,FALSE,https://github.com/theislab/scPoli_reproduce,NA,NA,NA
@@ -359,12 +359,12 @@ scripts/{integration,metrics,preprocessing,visualization}.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",[![](https://github.com/theislab/scib-pipeline/workflows/Manual%20workflow/badge.svg)](https://github.com/theislab/scib-pipeline/actions/runs/45420176545)
 theislab,scib-reproducibility,theislab/scib-reproducibility,77,4,4,19,FALSE,https://github.com/theislab/scib-reproducibility,NA,NA,NA
-theislab,sckitflow,theislab/sckitflow,9,0,16,2,FALSE,https://github.com/theislab/sckitflow,b46dd1f7b657ad8a11db6646c7b3103615f63e80,"Merge pull request #227 from theislab/refactor/probability_paths
+theislab,sckitflow,theislab/sckitflow,9,0,17,2,FALSE,https://github.com/theislab/sckitflow,b46dd1f7b657ad8a11db6646c7b3103615f63e80,"Merge pull request #227 from theislab/refactor/probability_paths
 
 Refactoring probability paths.",[![](https://github.com/theislab/sckitflow/workflows/Check%20Build/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039476) [![](https://github.com/theislab/sckitflow/workflows/Lint/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039517) [![](https://github.com/theislab/sckitflow/workflows/Notebooks/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039453) [![](https://github.com/theislab/sckitflow/workflows/Test%20(slow)/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039373) [![](https://github.com/theislab/sckitflow/workflows/Test/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039536)
 theislab,scproto,theislab/scproto,4,2,0,1,FALSE,https://github.com/theislab/scproto,NA,NA,NA
 theislab,sctram,theislab/sctram,4,1,0,1,FALSE,https://github.com/theislab/sctram,NA,NA,NA
-theislab,scvelo,theislab/scvelo,518,12,85,121,FALSE,https://github.com/theislab/scvelo,NA,NA,NA
+theislab,scvelo,theislab/scvelo,518,12,86,122,FALSE,https://github.com/theislab/scvelo,NA,NA,NA
 theislab,scvelo_notebooks,theislab/scvelo_notebooks,37,0,5,12,FALSE,https://github.com/theislab/scvelo_notebooks,NA,NA,NA
 theislab,sfaira,theislab/sfaira,135,6,167,11,FALSE,https://github.com/theislab/sfaira,NA,NA,NA
 theislab,sfaira-portal,theislab/sfaira-portal,0,2,2,0,FALSE,https://github.com/theislab/sfaira-portal,NA,NA,NA
