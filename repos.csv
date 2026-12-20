@@ -69,10 +69,10 @@ theislab,Statistical_Learning,theislab/Statistical_Learning,2,0,0,0,FALSE,https:
 bbm-macros only provides bbm.sty; the bbm10.tfm metrics come from the
 separate bbm package, which caused lecture builds to fail in CI.",[![](https://github.com/theislab/Statistical_Learning/workflows/Build%20PDFs/badge.svg)](https://github.com/theislab/Statistical_Learning/actions/runs/26879260423)
 theislab,annbatch_paper,theislab/annbatch_paper,0,0,0,0,FALSE,https://github.com/theislab/annbatch_paper,NA,NA,NA
-theislab,annchain,theislab/annchain,0,0,2,0,FALSE,https://github.com/theislab/annchain,34e2001ffd01650fefff099deb7c2ca0b3e413c0,"Merge pull request #29 from theislab/core-0.8
+theislab,annchain,theislab/annchain,0,0,7,0,FALSE,https://github.com/theislab/annchain,5b8fa2c031a26a25c1240cb48d16ee2277c158a7,"Merge pull request #38 from theislab/steps-without-add
 
-Needs annchain-core 0.8",[![](https://github.com/theislab/annchain/workflows/Check%20Build/badge.svg)](https://github.com/theislab/annchain/actions/runs/50398854870) [![](https://github.com/theislab/annchain/workflows/Test/badge.svg)](https://github.com/theislab/annchain/actions/runs/50398854797)
-theislab,annchain-core,theislab/annchain-core,1,0,11,0,FALSE,https://github.com/theislab/annchain-core,6b6812ab30385b5a2b84ba4221403aa20ef5e97f,"stream backed reads, bound pca memory by the stored chunk (#13)",[![](https://github.com/theislab/annchain-core/workflows/Check%20Build/badge.svg)](https://github.com/theislab/annchain-core/actions/runs/46926505562) [![](https://github.com/theislab/annchain-core/workflows/Test/badge.svg)](https://github.com/theislab/annchain-core/actions/runs/46926505488)
+Steps drop the add_ prefix",[![](https://github.com/theislab/annchain/workflows/Check%20Build/badge.svg)](https://github.com/theislab/annchain/actions/runs/50613009331) [![](https://github.com/theislab/annchain/workflows/Test/badge.svg)](https://github.com/theislab/annchain/actions/runs/50613009416)
+theislab,annchain-core,theislab/annchain-core,1,0,15,0,FALSE,https://github.com/theislab/annchain-core,6b6812ab30385b5a2b84ba4221403aa20ef5e97f,"stream backed reads, bound pca memory by the stored chunk (#13)",[![](https://github.com/theislab/annchain-core/workflows/Check%20Build/badge.svg)](https://github.com/theislab/annchain-core/actions/runs/46926505562) [![](https://github.com/theislab/annchain-core/workflows/Test/badge.svg)](https://github.com/theislab/annchain-core/actions/runs/46926505488)
 theislab,anndata2ri,theislab/anndata2ri,154,5,1,20,FALSE,https://github.com/theislab/anndata2ri,46ebc12bc607bfe1bed462b28c4268dfd19a1981,"chore(deps): bump https://github.com/biomejs/pre-commit from v2.6.9 to 2.6.10 in the pre-commit group (#331)
 
 Signed-off-by: dependabot[bot] <support@github.com>
@@ -95,7 +95,7 @@ Loader.n_batches and the epoch count only rows of positively weighted leaves.",[
 theislab,campa,theislab/campa,19,2,6,5,FALSE,https://github.com/theislab/campa,NA,NA,NA
 theislab,campa_ana,theislab/campa_ana,2,2,0,0,FALSE,https://github.com/theislab/campa_ana,NA,NA,NA
 theislab,cellflow_reproducibility,theislab/cellflow_reproducibility,12,0,1,5,FALSE,https://github.com/theislab/cellflow_reproducibility,NA,NA,NA
-theislab,cellink,theislab/cellink,49,2,0,12,FALSE,https://github.com/theislab/cellink,1ee3186f781ace200828df2d1987312e18cc0208,"Merge pull request #178 from aynemoon/perf/seismic-gene-blocks
+theislab,cellink,theislab/cellink,50,2,0,12,FALSE,https://github.com/theislab/cellink,1ee3186f781ace200828df2d1987312e18cc0208,"Merge pull request #178 from aynemoon/perf/seismic-gene-blocks
 
 Add memory-efficient gene-block processing for seismic",[![](https://github.com/theislab/cellink/workflows/Check%20Build/badge.svg)](https://github.com/theislab/cellink/actions/runs/48572795182) [![](https://github.com/theislab/cellink/workflows/Run%20Notebooks/badge.svg)](https://github.com/theislab/cellink/actions/runs/48572795222) [![](https://github.com/theislab/cellink/workflows/Test/badge.svg)](https://github.com/theislab/cellink/actions/runs/49468831080)
 theislab,cellink_reproducibility,theislab/cellink_reproducibility,0,0,0,0,FALSE,https://github.com/theislab/cellink_reproducibility,NA,NA,NA
@@ -113,7 +113,7 @@ theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/c
 - Interface: the sidebar's anchor chosen at once, clicks kept across a redraw under the press, focus without Firefox's late scroll, ""GitHub sync…"" usable during a background sync, the chat bar's notice kept.
 - Plotly: drawing yields to the page between steps, box outlier records precomputed.
 - Service worker: one registration per version, none while another version controls the page.
-- Tests: one run helper waits for a run's own result, actions waited for before reading, frame comparisons only through the settled helper, real-clock contracts on virtual time, test disks refuse removing an open file, readers at rest in fixtures.",[![](https://github.com/theislab/cellucid/workflows/R%20object%20drift/badge.svg)](https://github.com/theislab/cellucid/actions/runs/50005033070) [![](https://github.com/theislab/cellucid/workflows/Web%20app%20tests/badge.svg)](https://github.com/theislab/cellucid/actions/runs/50437115768)
+- Tests: one run helper waits for a run's own result, actions waited for before reading, frame comparisons only through the settled helper, real-clock contracts on virtual time, test disks refuse removing an open file, readers at rest in fixtures.",[![](https://github.com/theislab/cellucid/workflows/R%20object%20drift/badge.svg)](https://github.com/theislab/cellucid/actions/runs/50005033070) [![](https://github.com/theislab/cellucid/workflows/Web%20app%20tests/badge.svg)](https://github.com/theislab/cellucid/actions/runs/50575233083)
 theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/cellucid,6b24802d203e1260c6aec9050cb70ace9fee4a07,Fix,[![](https://github.com/theislab/cellucid/workflows/GL%20probe/badge.svg)](https://github.com/theislab/cellucid/actions/runs/39646038155)
 theislab,cellucid-annotation,theislab/cellucid-annotation,0,0,0,0,FALSE,https://github.com/theislab/cellucid-annotation,39456f89c16182dc9e55ec7da75d39252b9d2646,Fix,[![](https://github.com/theislab/cellucid-annotation/workflows/Template%20Tests/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/43434022669) [![](https://github.com/theislab/cellucid-annotation/workflows/Validate%20Annotation%20Files/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/43434022697)
 theislab,cellucid-datasets,theislab/cellucid-datasets,0,0,0,0,FALSE,https://github.com/theislab/cellucid-datasets,ba374e5dbc73e5393944e9b3f7d672868f63d87e,"Cellucid sample datasets: Cellucid-ready AnnData Zarr stores, the 10k PBMC counts, their catalog, session presets and build scripts",[![](https://github.com/theislab/cellucid-datasets/workflows/Dataset%20contracts/badge.svg)](https://github.com/theislab/cellucid-datasets/actions/runs/49924913505)
@@ -207,7 +207,7 @@ theislab,gastrulation_analysis,theislab/gastrulation_analysis,10,2,0,1,FALSE,htt
 theislab,geome,theislab/geome,17,1,9,5,FALSE,https://github.com/theislab/geome,698d36d1beaa83d62574e26b86a3dff0f175ddb9,"Merge pull request #70 from theislab/dependabot/github_actions/actions-deps-2514a98571
 
 Bump astral-sh/setup-uv from 9.0.0 to 10.0.1 in the actions-deps group",[![](https://github.com/theislab/geome/workflows/Check%20Build/badge.svg)](https://github.com/theislab/geome/actions/runs/32635909908) [![](https://github.com/theislab/geome/workflows/Test/badge.svg)](https://github.com/theislab/geome/actions/runs/49469113035)
-theislab,gh-dashboard,theislab/gh-dashboard,8,1,1,0,FALSE,https://github.com/theislab/gh-dashboard,c6963f5924b61cd73ccf69574308dd8e9b79ef36,[status] 2026-12-18 12:10:47 UTC,[![](https://github.com/theislab/gh-dashboard/workflows/Render%20Status/badge.svg)](https://github.com/theislab/gh-dashboard/actions/runs/50484895107)
+theislab,gh-dashboard,theislab/gh-dashboard,8,1,1,0,FALSE,https://github.com/theislab/gh-dashboard,4ff32a25ddd19c2549773908836debf490832dfc,[status] 2026-12-19 12:09:31 UTC,[![](https://github.com/theislab/gh-dashboard/workflows/Render%20Status/badge.svg)](https://github.com/theislab/gh-dashboard/actions/runs/50622474061)
 theislab,graph_abstraction,theislab/graph_abstraction,27,2,0,10,FALSE,https://github.com/theislab/graph_abstraction,NA,NA,NA
 theislab,graphcompass,theislab/graphcompass,39,1,5,2,FALSE,https://github.com/theislab/graphcompass,NA,NA,NA
 theislab,greatpy,theislab/greatpy,17,2,5,2,FALSE,https://github.com/theislab/greatpy,NA,NA,NA
@@ -438,12 +438,9 @@ theislab,spapros_reproducibility,theislab/spapros_reproducibility,3,0,0,1,FALSE,
 theislab,spatial_atlas_ssl,theislab/spatial_atlas_ssl,5,1,0,0,FALSE,https://github.com/theislab/spatial_atlas_ssl,NA,NA,NA
 theislab,spatial_pancreas,theislab/spatial_pancreas,0,1,0,0,FALSE,https://github.com/theislab/spatial_pancreas,NA,NA,NA
 theislab,spatial_scog_workshop_2022,theislab/spatial_scog_workshop_2022,54,7,0,26,FALSE,https://github.com/theislab/spatial_scog_workshop_2022,NA,NA,NA
-theislab,spatialdata-db-client,theislab/spatialdata-db-client,3,0,5,0,FALSE,https://github.com/theislab/spatialdata-db-client,8bb00447eb115f7b5958a0486b5467f51187ad41,"Merge pull request #99 from theislab/docs/intersphinx-timeout-nonfatal
+theislab,spatialdata-db-client,theislab/spatialdata-db-client,3,0,6,0,FALSE,https://github.com/theislab/spatialdata-db-client,a04b864150b6b79f7502e079e3db33d6b31437d2,"Merge pull request #101 from theislab/docs/data-overview-1210
 
-docs: an unreachable intersphinx inventory no longer fails the build",[![](https://github.com/theislab/spatialdata-db-client/workflows/publish-catalog/badge.svg)](https://github.com/theislab/spatialdata-db-client/actions/runs/49045601939)
-theislab,spatialdata-db-client,theislab/spatialdata-db-client,3,0,5,0,FALSE,https://github.com/theislab/spatialdata-db-client,a04b864150b6b79f7502e079e3db33d6b31437d2,"Merge pull request #101 from theislab/docs/data-overview-1210
-
-docs: data overview from catalog release 2026-12-10",[![](https://github.com/theislab/spatialdata-db-client/workflows/Test/badge.svg)](https://github.com/theislab/spatialdata-db-client/actions/runs/49595916134)
+docs: data overview from catalog release 2026-12-10",[![](https://github.com/theislab/spatialdata-db-client/workflows/publish-catalog/badge.svg)](https://github.com/theislab/spatialdata-db-client/actions/runs/50558560770) [![](https://github.com/theislab/spatialdata-db-client/workflows/Test/badge.svg)](https://github.com/theislab/spatialdata-db-client/actions/runs/49595916134)
 theislab,spatialdata-db-feedback,theislab/spatialdata-db-feedback,2,0,22,0,FALSE,https://github.com/theislab/spatialdata-db-feedback,NA,NA,NA
 theislab,sprotmetrics,theislab/sprotmetrics,2,0,3,1,FALSE,https://github.com/theislab/sprotmetrics,bb8e962a7eaa4b7e09a09fc7598c124e7b21dce2,"Document how the metric reference and its figures are produced
 
