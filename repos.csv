@@ -83,10 +83,10 @@ separate bbm package, which caused lecture builds to fail in CI.",[![](https://g
 theislab,annbatch_paper,theislab/annbatch_paper,0,0,0,0,FALSE,https://github.com/theislab/annbatch_paper,NA,NA,NA
 theislab,annchain,theislab/annchain,0,0,6,0,FALSE,https://github.com/theislab/annchain,d70502b954567f9fd99ad722761756e665cb718e,Check AnnData representations before execution and support lazy normalization (#45),[![](https://github.com/theislab/annchain/workflows/Check%20Build/badge.svg)](https://github.com/theislab/annchain/actions/runs/50684858756) [![](https://github.com/theislab/annchain/workflows/Test/badge.svg)](https://github.com/theislab/annchain/actions/runs/50684858672)
 theislab,annchain-core,theislab/annchain-core,1,0,15,0,FALSE,https://github.com/theislab/annchain-core,6b6812ab30385b5a2b84ba4221403aa20ef5e97f,"stream backed reads, bound pca memory by the stored chunk (#13)",[![](https://github.com/theislab/annchain-core/workflows/Check%20Build/badge.svg)](https://github.com/theislab/annchain-core/actions/runs/46926505562) [![](https://github.com/theislab/annchain-core/workflows/Test/badge.svg)](https://github.com/theislab/annchain-core/actions/runs/46926505488)
-theislab,anndata2ri,theislab/anndata2ri,154,5,1,20,FALSE,https://github.com/theislab/anndata2ri,46ebc12bc607bfe1bed462b28c4268dfd19a1981,"chore(deps): bump https://github.com/biomejs/pre-commit from v2.6.9 to 2.6.10 in the pre-commit group (#331)
+theislab,anndata2ri,theislab/anndata2ri,154,5,1,20,FALSE,https://github.com/theislab/anndata2ri,8cf35cccc7dd0e83b4cca8223217a2c53cbf4ce9,"chore(deps): bump the pre-commit group with 3 updates (#332)
 
 Signed-off-by: dependabot[bot] <support@github.com>
-Co-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",[![](https://github.com/theislab/anndata2ri/workflows/Unit%20Tests/badge.svg)](https://github.com/theislab/anndata2ri/actions/runs/50020833562)
+Co-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",[![](https://github.com/theislab/anndata2ri/workflows/Unit%20Tests/badge.svg)](https://github.com/theislab/anndata2ri/actions/runs/51551451414)
 theislab,archmap,theislab/archmap,11,3,4,0,FALSE,https://github.com/theislab/archmap,NA,NA,NA
 theislab,archmap_admin,theislab/archmap_admin,0,1,0,0,FALSE,https://github.com/theislab/archmap_admin,NA,NA,NA
 theislab,archmap_data,theislab/archmap_data,7,0,2,0,FALSE,https://github.com/theislab/archmap_data,NA,NA,NA
@@ -112,17 +112,59 @@ theislab,cellrank_protocol,theislab/cellrank_protocol,3,1,0,0,FALSE,https://gith
 theislab,cellrank_reproducibility,theislab/cellrank_reproducibility,19,1,1,8,FALSE,https://github.com/theislab/cellrank_reproducibility,NA,NA,NA
 theislab,cellrank_reproducibility_preprint,theislab/cellrank_reproducibility_preprint,3,0,0,0,FALSE,https://github.com/theislab/cellrank_reproducibility_preprint,NA,NA,NA
 theislab,cells-are-not-sentences,theislab/cells-are-not-sentences,0,0,0,0,FALSE,https://github.com/theislab/cells-are-not-sentences,NA,NA,NA
+theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/cellucid,3100c25b02f6aa1dbd81d46cd0c85de6bc1648f2,"Web app 0.9.9: a whole analysis in the browser, with its history
+
+Everything of the web app since 0.9.8, as one commit. The changelog is in
+cellucid-python, CHANGELOG.md, [0.9.9].
+
+- The start: one window for your own data, what you had open last and the
+  samples, none of which opens by itself; one search field for genes,
+  fields and analyses.
+- Compute and analyses: batch correction, gene sets and networks, cell type
+  prediction, ligand and receptor pairs, copy number, RNA velocity, surface
+  proteins and hashtags, ambient RNA, gene programs, spatial statistics and
+  comparisons across donors, each held to its reference implementation.
+- Histories, sessions of format 5, saved states, and replay of the steps.
+- Agents: Claude and ChatGPT with Cellucid's own tools, the actions they
+  call, and what they may see of a dataset.
+- Reading, drawing and exporting: AnnData, 10x, Seurat and SpatialData
+  files, the renderer's work per frame, and figures as SVG, PDF and PNG.
+- The tests, the build and the deployment that goes live after its tests.",[![](https://github.com/theislab/cellucid/workflows/Deploy%20www.cellucid.com/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51578187829) [![](https://github.com/theislab/cellucid/workflows/R%20object%20drift/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51553963997) [![](https://github.com/theislab/cellucid/workflows/Web%20app%20tests/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51553963862)
 theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/cellucid,6b24802d203e1260c6aec9050cb70ace9fee4a07,Fix,[![](https://github.com/theislab/cellucid/workflows/GL%20probe/badge.svg)](https://github.com/theislab/cellucid/actions/runs/39646038155)
-theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/cellucid,747b412e2b6a005769b5516b207470b299f0b50d,"Browser tests: a row's parts are measured in the row, and Level of detail's test waits for the coarsest level",[![](https://github.com/theislab/cellucid/workflows/Web%20app%20tests/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51325647581)
-theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/cellucid,76b1575fd87cc9cf45110ebd6b320b07bf97f9d9,"History: each step asks a gene for its own filter and colors by name, quick however many genes there are",[![](https://github.com/theislab/cellucid/workflows/R%20object%20drift/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51249852855)
-theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/cellucid,cfb6da3e39b66bda52ec171d3f5955ecd304713d,"Focus: a button that gets its focus back keeps the ring it had, the keyboard's or none",[![](https://github.com/theislab/cellucid/workflows/Deploy%20www.cellucid.com/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51324218364)
-theislab,cellucid-annotation,theislab/cellucid-annotation,0,0,0,0,FALSE,https://github.com/theislab/cellucid-annotation,e335576bdecce485ab533cf73cfe20397fd0a6ee,The library holds cell type models and ligand and receptor pairs too,[![](https://github.com/theislab/cellucid-annotation/workflows/Template%20Tests/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/51248441721) [![](https://github.com/theislab/cellucid-annotation/workflows/Validate%20Annotation%20Files/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/51248441577)
-theislab,cellucid-datasets,theislab/cellucid-datasets,0,0,0,0,FALSE,https://github.com/theislab/cellucid-datasets,6183f388198acdf94f3a41725916498d69a88d30,"Cellucid sample datasets: Cellucid-ready AnnData Zarr stores, the 10k PBMC counts, their catalog, session presets and build scripts",[![](https://github.com/theislab/cellucid-datasets/workflows/Dataset%20contracts/badge.svg)](https://github.com/theislab/cellucid-datasets/actions/runs/51248670397)
+theislab,cellucid-annotation,theislab/cellucid-annotation,0,0,0,0,FALSE,https://github.com/theislab/cellucid-annotation,3504db3cefbec8c4dbde7e470c8ceac0b8e412bc,"README and contributing guide of 0.9.9: what a consensus is, and the library among the repositories
+
+Also a time limit on every job of the CI, and Helmholtz Munich as the
+publisher in the citation.",[![](https://github.com/theislab/cellucid-annotation/workflows/Template%20Tests/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/51516308509) [![](https://github.com/theislab/cellucid-annotation/workflows/Validate%20Annotation%20Files/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/51516308504)
+theislab,cellucid-datasets,theislab/cellucid-datasets,0,0,0,0,FALSE,https://github.com/theislab/cellucid-datasets,495dc21cdebc05081129f1e2c5a3ec0efc9e4ea7,"Cellucid sample datasets: Cellucid-ready AnnData Zarr stores, the 10k PBMC counts, their catalog, session presets and build scripts",[![](https://github.com/theislab/cellucid-datasets/workflows/Dataset%20contracts/badge.svg)](https://github.com/theislab/cellucid-datasets/actions/runs/51416863959)
 theislab,cellucid-demo-custom-datasets,theislab/cellucid-demo-custom-datasets,0,0,0,0,FALSE,https://github.com/theislab/cellucid-demo-custom-datasets,NA,NA,NA
-theislab,cellucid-library,theislab/cellucid-library,0,0,0,0,FALSE,https://github.com/theislab/cellucid-library,f73294fdbc78c9ea6528486b74057ee113c954fc,Scripts: a script started through a link does its work,[![](https://github.com/theislab/cellucid-library/workflows/Rebuild%20from%20the%20sources/badge.svg)](https://github.com/theislab/cellucid-library/actions/runs/51248434113) [![](https://github.com/theislab/cellucid-library/workflows/Library%20contracts/badge.svg)](https://github.com/theislab/cellucid-library/actions/runs/51248434054)
+theislab,cellucid-library,theislab/cellucid-library,0,0,0,0,FALSE,https://github.com/theislab/cellucid-library,cd05972609efbdc8719c5bcd44c04bba370f62df,Gene positions: where each human and mouse gene lies on its chromosome,[![](https://github.com/theislab/cellucid-library/workflows/Rebuild%20from%20the%20sources/badge.svg)](https://github.com/theislab/cellucid-library/actions/runs/51416871072)
+theislab,cellucid-library,theislab/cellucid-library,0,0,0,0,FALSE,https://github.com/theislab/cellucid-library,da0402ebe08239eb5e3bd05842d038ba9e53263f,"Gene sets, networks, cell type models, ligand and receptor pairs, gene names, common names, positions and orthologs
+
+The reference data the methods of the web app read, each entry with its
+licence, its citation and the script that makes it, and the catalog the web
+app opens them by.",[![](https://github.com/theislab/cellucid-library/workflows/Library%20contracts/badge.svg)](https://github.com/theislab/cellucid-library/actions/runs/51516368708)
 theislab,cellucid-python,theislab/cellucid-python,4,0,1,1,FALSE,https://github.com/theislab/cellucid-python,6501e3769ce27f3397c1e1e6b95332a2725d0798,Update,[![](https://github.com/theislab/cellucid-python/workflows/Publish%20to%20PyPI/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/41350467816)
-theislab,cellucid-python,theislab/cellucid-python,4,0,1,1,FALSE,https://github.com/theislab/cellucid-python,67e2ed4d036c284359d27c819e4abdfb640e68d8,"Sessions: a copy of a computed field holds what the viewer showed, or is left out by name",[![](https://github.com/theislab/cellucid-python/workflows/Docs%20Check/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51294648428) [![](https://github.com/theislab/cellucid-python/workflows/Read%20the%20Docs%20Trigger/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51294648350) [![](https://github.com/theislab/cellucid-python/workflows/Python%20package/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51294648420)
-theislab,cellucid-r,theislab/cellucid-r,1,0,0,0,FALSE,https://github.com/theislab/cellucid-r,79c190d70e33a336ee7b2dbb564bf4dbb17aa458,"Sessions: a matrix given in the object's place is read by its genes, and a copy of a computed field holds what the viewer showed",[![](https://github.com/theislab/cellucid-r/workflows/R-CMD-check/badge.svg)](https://github.com/theislab/cellucid-r/actions/runs/51294655597) [![](https://github.com/theislab/cellucid-r/workflows/pkgdown/badge.svg)](https://github.com/theislab/cellucid-r/actions/runs/51294655485)
+theislab,cellucid-python,theislab/cellucid-python,4,0,1,1,FALSE,https://github.com/theislab/cellucid-python,d4b648cc06e7d6d40e7d3d4d531c0a12dd87bfb9,"Python package 0.9.9: headless use, agents, and the documentation of 0.9.9
+
+Everything of the package and of the documentation site since 0.9.8, as one
+commit. What changed is in CHANGELOG.md, [0.9.9].
+
+- The viewer without a visible window, and its tools for agents over MCP,
+  with the extension and the plugin that bring them into an AI app.
+- prepare(), the served stores and the sessions, with a class and a code for
+  every refusal.
+- The web app's new computations and analyses called from Python.
+- The guides, the tutorials, the method reference and the developer pages.",[![](https://github.com/theislab/cellucid-python/workflows/Docs%20Check/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51553695625) [![](https://github.com/theislab/cellucid-python/workflows/Read%20the%20Docs%20Trigger/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51553695631) [![](https://github.com/theislab/cellucid-python/workflows/Python%20package/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51553695665)
+theislab,cellucid-r,theislab/cellucid-r,1,0,0,0,FALSE,https://github.com/theislab/cellucid-r,9f6bc934e80153f17ab0543e86f5f90a78d814dd,"R package 0.9.9: the web app's new computations, sessions and refusals with codes
+
+Everything of the package since 0.9.8, as one commit. What changed is in
+NEWS.md, cellucid 0.9.9.
+
+- The web app's new computations and analyses called from R.
+- cellucid_prepare(), the served stores and the sessions, with a class and a
+  code for every error.
+- Seurat, SingleCellExperiment and SummarizedExperiment objects read and
+  written back, with SeuratObject 4 as with 5.",[![](https://github.com/theislab/cellucid-r/workflows/R-CMD-check/badge.svg)](https://github.com/theislab/cellucid-r/actions/runs/51553709790) [![](https://github.com/theislab/cellucid-r/workflows/pkgdown/badge.svg)](https://github.com/theislab/cellucid-r/actions/runs/51553709666)
 theislab,chem-perturbridge_lpm,theislab/chem-perturbridge_lpm,1,0,0,0,FALSE,https://github.com/theislab/chem-perturbridge_lpm,NA,NA,NA
 theislab,chemCPA,theislab/chemCPA,165,2,8,37,FALSE,https://github.com/theislab/chemCPA,NA,NA,NA
 theislab,chimera,theislab/chimera,9,0,0,0,FALSE,https://github.com/theislab/chimera,NA,NA,NA
@@ -205,7 +247,7 @@ theislab,gastrulation_analysis,theislab/gastrulation_analysis,10,2,0,1,FALSE,htt
 theislab,geome,theislab/geome,17,1,9,5,FALSE,https://github.com/theislab/geome,698d36d1beaa83d62574e26b86a3dff0f175ddb9,"Merge pull request #70 from theislab/dependabot/github_actions/actions-deps-2514a98571
 
 Bump astral-sh/setup-uv from 9.0.0 to 10.0.1 in the actions-deps group",[![](https://github.com/theislab/geome/workflows/Check%20Build/badge.svg)](https://github.com/theislab/geome/actions/runs/32635909908) [![](https://github.com/theislab/geome/workflows/Test/badge.svg)](https://github.com/theislab/geome/actions/runs/49469113035)
-theislab,gh-dashboard,theislab/gh-dashboard,8,1,1,0,FALSE,https://github.com/theislab/gh-dashboard,f29f0a2e043d8489a1f871d8124ca29c01626e83,[status] 2026-12-22 12:10:07 UTC,[![](https://github.com/theislab/gh-dashboard/workflows/Render%20Status/badge.svg)](https://github.com/theislab/gh-dashboard/actions/runs/51327430029)
+theislab,gh-dashboard,theislab/gh-dashboard,8,1,1,0,FALSE,https://github.com/theislab/gh-dashboard,6589d35fc56871740487e049532bd0e135692ffe,[status] 2026-12-23 12:10:45 UTC,[![](https://github.com/theislab/gh-dashboard/workflows/Render%20Status/badge.svg)](https://github.com/theislab/gh-dashboard/actions/runs/51580872619)
 theislab,graph_abstraction,theislab/graph_abstraction,27,2,0,10,FALSE,https://github.com/theislab/graph_abstraction,NA,NA,NA
 theislab,graphcompass,theislab/graphcompass,39,1,5,2,FALSE,https://github.com/theislab/graphcompass,NA,NA,NA
 theislab,greatpy,theislab/greatpy,17,2,5,2,FALSE,https://github.com/theislab/greatpy,NA,NA,NA
@@ -225,13 +267,8 @@ theislab,idtrack,theislab/idtrack,13,0,0,1,FALSE,https://github.com/theislab/idt
 Run on the twelve graphs of release 116 with the catalogue the release
 ships; the other examples of the page give the same outputs.",[![](https://github.com/theislab/idtrack/workflows/Build%20Documentation/badge.svg)](https://github.com/theislab/idtrack/actions/runs/49633886168) [![](https://github.com/theislab/idtrack/workflows/Build%20IDTrack%20Package/badge.svg)](https://github.com/theislab/idtrack/actions/runs/49643281798) [![](https://github.com/theislab/idtrack/workflows/Dependency%20Compatibility/badge.svg)](https://github.com/theislab/idtrack/actions/runs/49643281720) [![](https://github.com/theislab/idtrack/workflows/Run%20IDTrack%20Tests/badge.svg)](https://github.com/theislab/idtrack/actions/runs/49643281867)
 theislab,idtrack-reproducibility,theislab/idtrack-reproducibility,0,0,0,0,FALSE,https://github.com/theislab/idtrack-reproducibility,a2f7eaaacfed50efa2e1b22680117fb59cb94a48,Fit Extended Data Fig. 9c's title in three lines by giving its median differences after a semicolon,[![](https://github.com/theislab/idtrack-reproducibility/workflows/tests/badge.svg)](https://github.com/theislab/idtrack-reproducibility/actions/runs/50213816815)
-theislab,idtrack-web,theislab/idtrack-web,0,0,0,0,FALSE,https://github.com/theislab/idtrack-web,15a0271d36435b87ae81e9fcab75e8c50522546f,"Pin IDTrack by its tag v0.2.0
-
-The tag names the commit the api was pinned to and tested on (80c550b), so the
-lock records the same commit; SETUP.md section 3 says the pin is the tag.",[![](https://github.com/theislab/idtrack-web/workflows/api/badge.svg)](https://github.com/theislab/idtrack-web/actions/runs/49660600138)
-theislab,idtrack-web,theislab/idtrack-web,0,0,0,0,FALSE,https://github.com/theislab/idtrack-web,e20260986d2f77b4dfe102a851fecf378ccc33c4,"Give the end-to-end job the time its tests take
-
-The job's tests now take about 40 minutes on the runner's two workers, since each page is measured only once its own code has drawn it; the limit of 30 minutes stopped the run with every test so far passing.",[![](https://github.com/theislab/idtrack-web/workflows/web/badge.svg)](https://github.com/theislab/idtrack-web/actions/runs/49666746188)
+theislab,idtrack-web,theislab/idtrack-web,0,0,0,0,FALSE,https://github.com/theislab/idtrack-web,506bd75388e0b34d7bd3caff6f220e9d8c89d8a6,"Keep the frontend's tests inside web/, as its image builds them",[![](https://github.com/theislab/idtrack-web/workflows/site/badge.svg)](https://github.com/theislab/idtrack-web/actions/runs/51579217295) [![](https://github.com/theislab/idtrack-web/workflows/web/badge.svg)](https://github.com/theislab/idtrack-web/actions/runs/51560501672)
+theislab,idtrack-web,theislab/idtrack-web,0,0,0,0,FALSE,https://github.com/theislab/idtrack-web,d38c52acb717e093f36d1ba02fb12274681ca499,Merge main,[![](https://github.com/theislab/idtrack-web/workflows/api/badge.svg)](https://github.com/theislab/idtrack-web/actions/runs/51556030485)
 theislab,ifcseq,theislab/ifcseq,1,1,0,1,FALSE,https://github.com/theislab/ifcseq,NA,NA,NA
 theislab,imseq-analysis,theislab/imseq-analysis,0,0,0,0,FALSE,https://github.com/theislab/imseq-analysis,NA,NA,NA
 theislab,inVAE,theislab/inVAE,20,2,1,3,FALSE,https://github.com/theislab/inVAE,NA,NA,NA
@@ -240,57 +277,27 @@ theislab,integraph,theislab/integraph,0,1,4,0,FALSE,https://github.com/theislab/
 theislab,interaction-tools,theislab/interaction-tools,3,2,0,0,FALSE,https://github.com/theislab/interaction-tools,NA,NA,NA
 theislab,interactive_plotting,theislab/interactive_plotting,22,2,12,6,FALSE,https://github.com/theislab/interactive_plotting,NA,NA,NA
 theislab,intercode,theislab/intercode,6,1,1,1,FALSE,https://github.com/theislab/intercode,NA,NA,NA
-theislab,interscale,theislab/interscale,14,1,11,3,FALSE,https://github.com/theislab/interscale,ab54d92ee4e69620ac3e43049dc98280f03bfd93,"InterScale revisions: update code base (#78)
+theislab,interscale,theislab/interscale,14,1,9,3,FALSE,https://github.com/theislab/interscale,a940d5e7258f3e299b6b8cefc0c66d41bf97f89f,"[pre-commit.ci] pre-commit autoupdate (#75)
 
-* attn_matrix_key
+* [pre-commit.ci] pre-commit autoupdate
 
-* add mean offset and sce_alpha
-
-* common decorator for colors and settings
-
-* metric dependent gene rank analysis
-
-* decorator figure to gene_level_plots/
-
-* add scripts (graph_class) and donor preprocessing
+updates:
+- [github.com/biomejs/pre-commit: v2.6.3 → v2.6.11](https://github.com/biomejs/pre-commit/compare/v2.6.3...v2.6.11)
+- [github.com/tox-dev/pyproject-fmt: v2.30.3 → v2.31.6](https://github.com/tox-dev/pyproject-fmt/compare/v2.30.3...v2.31.6)
+- [github.com/astral-sh/ruff-pre-commit: v0.17.2 → v0.17.8](https://github.com/astral-sh/ruff-pre-commit/compare/v0.17.2...v0.17.8)
 
 * [pre-commit.ci] auto fixes from pre-commit.com hooks
 
 for more information, see https://pre-commit.ci
 
-* Cap torch below 2.16 to fix CI
+* [pre-commit.ci] auto fixes from pre-commit.com hooks
 
-torch 2.16.0 removed torch.jit.script, which torch-geometric 2.8.1 (the
-latest release) calls when it is imported. Every test module and the docs
-build failed at import. main's last green run used torch 2.15.0.
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-
-* Cap numpy below 2.6 in the pre-release test job
-
-numpy 2.6.0rc1 no longer exports NDArray from numpy._typing._array_like.
-scanpy 1.13.1 and scanpy main import it from there, so `import scanpy`
-and every test module failed in the pre-release job.
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-
-* Apply the pre-release numpy cap during resolution
-
-Installing numpy<2.6 as an extra dependency ran after the main resolution.
-That resolution had picked numba 0.63.0b1, the only numba that accepted
-numpy 2.6.0rc1. The extra step downgraded numpy to 2.5.5 but kept that
-numba beta, which fails to import on numpy 2.5 (no np.row_stack).
-
-Pass the cap to uv as UV_CONSTRAINT instead, for the pre-release job only.
-Resolved locally with uv pip compile: numba 0.68.1 with numpy 2.5.5, the
-same pair as the stable jobs.
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+for more information, see https://pre-commit.ci
 
 ---------
 
 Co-authored-by: pre-commit-ci[bot] <66853113+pre-commit-ci[bot]@users.noreply.github.com>
-Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",[![](https://github.com/theislab/interscale/workflows/Check%20Build/badge.svg)](https://github.com/theislab/interscale/actions/runs/51302467185) [![](https://github.com/theislab/interscale/workflows/Test/badge.svg)](https://github.com/theislab/interscale/actions/runs/51302467322)
+Co-authored-by: Francesca Drummer <36380336+FrancescaDr@users.noreply.github.com>",[![](https://github.com/theislab/interscale/workflows/Check%20Build/badge.svg)](https://github.com/theislab/interscale/actions/runs/51367940138) [![](https://github.com/theislab/interscale/workflows/Test/badge.svg)](https://github.com/theislab/interscale/actions/runs/51367939983)
 theislab,ipsc_ipd_analysis,theislab/ipsc_ipd_analysis,0,1,0,0,FALSE,https://github.com/theislab/ipsc_ipd_analysis,NA,NA,NA
 theislab,jump-cpg0016-segmentation,theislab/jump-cpg0016-segmentation,9,0,3,0,FALSE,https://github.com/theislab/jump-cpg0016-segmentation,NA,NA,NA
 theislab,kBET,theislab/kBET,181,6,12,24,FALSE,https://github.com/theislab/kBET,NA,NA,NA
@@ -395,7 +402,7 @@ theislab,scarches_protocol,theislab/scarches_protocol,0,1,2,0,FALSE,https://gith
 theislab,scatac_poisson_reproducibility,theislab/scatac_poisson_reproducibility,9,1,0,0,FALSE,https://github.com/theislab/scatac_poisson_reproducibility,NA,NA,NA
 theislab,scgen,theislab/scgen,365,7,31,75,FALSE,https://github.com/theislab/scgen,NA,NA,NA
 theislab,scgen-reproducibility,theislab/scgen-reproducibility,36,2,7,12,FALSE,https://github.com/theislab/scgen-reproducibility,NA,NA,NA
-theislab,scib,theislab/scib,438,11,45,80,FALSE,https://github.com/theislab/scib,cd67913396b4c0430710b3d90f1d1841f5fa4468,"chore(main): release 1.2.1 (#434)
+theislab,scib,theislab/scib,438,11,46,81,FALSE,https://github.com/theislab/scib,cd67913396b4c0430710b3d90f1d1841f5fa4468,"chore(main): release 1.2.1 (#434)
 
 Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",[![](https://github.com/theislab/scib/workflows/Deployment/badge.svg)](https://github.com/theislab/scib/actions/runs/25017026834) [![](https://github.com/theislab/scib/workflows/Test/badge.svg)](https://github.com/theislab/scib/actions/runs/25017026861)
 theislab,scib-pipeline,theislab/scib-pipeline,86,4,16,29,FALSE,https://github.com/theislab/scib-pipeline,4bc58b83f58b8f35ad004178775cf2b4a3287121,"WIP: scAtlasTb comparison changes (backup before cluster migration)
@@ -412,7 +419,7 @@ theislab,sckitflow,theislab/sckitflow,9,0,19,2,FALSE,https://github.com/theislab
 Refactoring probability paths.",[![](https://github.com/theislab/sckitflow/workflows/Check%20Build/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039476) [![](https://github.com/theislab/sckitflow/workflows/Lint/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039517) [![](https://github.com/theislab/sckitflow/workflows/Notebooks/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039453) [![](https://github.com/theislab/sckitflow/workflows/Test%20(slow)/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039373) [![](https://github.com/theislab/sckitflow/workflows/Test/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039536)
 theislab,scproto,theislab/scproto,4,2,0,1,FALSE,https://github.com/theislab/scproto,NA,NA,NA
 theislab,sctram,theislab/sctram,4,1,0,1,FALSE,https://github.com/theislab/sctram,NA,NA,NA
-theislab,scvelo,theislab/scvelo,518,12,87,122,FALSE,https://github.com/theislab/scvelo,NA,NA,NA
+theislab,scvelo,theislab/scvelo,519,12,87,122,FALSE,https://github.com/theislab/scvelo,NA,NA,NA
 theislab,scvelo_notebooks,theislab/scvelo_notebooks,37,0,5,12,FALSE,https://github.com/theislab/scvelo_notebooks,NA,NA,NA
 theislab,sfaira,theislab/sfaira,135,6,167,11,FALSE,https://github.com/theislab/sfaira,NA,NA,NA
 theislab,sfaira-portal,theislab/sfaira-portal,0,2,2,0,FALSE,https://github.com/theislab/sfaira-portal,NA,NA,NA
@@ -470,7 +477,7 @@ Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>
 Co-authored-by: Copilot <175728472+Copilot@users.noreply.github.com>
 Co-authored-by: Artur Szalata <arturs6668@gmail.com>
 Co-authored-by: Claude Sonnet 5 <noreply@anthropic.com>",[![](https://github.com/theislab/single-cell-transformer-papers/workflows/Document%20Generation/badge.svg)](https://github.com/theislab/single-cell-transformer-papers/actions/runs/31963310077)
-theislab,single-cell-tutorial,theislab/single-cell-tutorial,1606,48,22,491,FALSE,https://github.com/theislab/single-cell-tutorial,NA,NA,NA
+theislab,single-cell-tutorial,theislab/single-cell-tutorial,1607,48,22,491,FALSE,https://github.com/theislab/single-cell-tutorial,NA,NA,NA
 theislab,singlecell_proteomics,theislab/singlecell_proteomics,6,3,6,2,FALSE,https://github.com/theislab/singlecell_proteomics,NA,NA,NA
 theislab,spapros,theislab/spapros,51,2,20,12,FALSE,https://github.com/theislab/spapros,1ad9e502df7ce86bbc9c8360f570ee4dba1b9954,"Update stale NMI reference values in test_clustering_nmis
 
@@ -486,9 +493,9 @@ theislab,spapros_reproducibility,theislab/spapros_reproducibility,3,0,0,1,FALSE,
 theislab,spatial_atlas_ssl,theislab/spatial_atlas_ssl,5,1,0,0,FALSE,https://github.com/theislab/spatial_atlas_ssl,NA,NA,NA
 theislab,spatial_pancreas,theislab/spatial_pancreas,0,1,0,0,FALSE,https://github.com/theislab/spatial_pancreas,NA,NA,NA
 theislab,spatial_scog_workshop_2022,theislab/spatial_scog_workshop_2022,54,7,0,26,FALSE,https://github.com/theislab/spatial_scog_workshop_2022,NA,NA,NA
-theislab,spatialdata-db-client,theislab/spatialdata-db-client,3,0,5,0,FALSE,https://github.com/theislab/spatialdata-db-client,8e89bb511614ffd3d3f0c4a69a3f217b907c7c4e,"Merge pull request #115 from theislab/fix/audit-s2
+theislab,spatialdata-db-client,theislab/spatialdata-db-client,3,0,5,0,FALSE,https://github.com/theislab/spatialdata-db-client,c9079ce692575bdf019f2f5715951928cc8e3c10,"Merge pull request #116 from theislab/test/public-url-new-bucket
 
-Audit batch 2: cache_dir for stores, local catalogs in place, verify(), MCP caps, docs and release workflows",[![](https://github.com/theislab/spatialdata-db-client/workflows/Test/badge.svg)](https://github.com/theislab/spatialdata-db-client/actions/runs/51237037815)
+tests: network tests read a current store on the AWS bucket",[![](https://github.com/theislab/spatialdata-db-client/workflows/Test/badge.svg)](https://github.com/theislab/spatialdata-db-client/actions/runs/51375113816)
 theislab,spatialdata-db-feedback,theislab/spatialdata-db-feedback,2,0,22,0,FALSE,https://github.com/theislab/spatialdata-db-feedback,NA,NA,NA
 theislab,sprotmetrics,theislab/sprotmetrics,2,0,3,1,FALSE,https://github.com/theislab/sprotmetrics,bb8e962a7eaa4b7e09a09fc7598c124e7b21dce2,"Document how the metric reference and its figures are produced
 
