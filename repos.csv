@@ -112,43 +112,26 @@ theislab,cellrank_protocol,theislab/cellrank_protocol,3,1,0,0,FALSE,https://gith
 theislab,cellrank_reproducibility,theislab/cellrank_reproducibility,19,1,1,8,FALSE,https://github.com/theislab/cellrank_reproducibility,NA,NA,NA
 theislab,cellrank_reproducibility_preprint,theislab/cellrank_reproducibility_preprint,3,0,0,0,FALSE,https://github.com/theislab/cellrank_reproducibility_preprint,NA,NA,NA
 theislab,cells-are-not-sentences,theislab/cells-are-not-sentences,0,0,0,0,FALSE,https://github.com/theislab/cells-are-not-sentences,NA,NA,NA
+theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/cellucid,393387fcfdbf1f1952e784b76e49da0ce160d9b7,"CI: a checkout that gets no connection is asked once more
+
+- Git has no limit for a connection that never comes about, and waits five minutes. The
+  first try of every checkout has a limit of its own, and the step after it asks for the
+  same where the first failed.",[![](https://github.com/theislab/cellucid/workflows/R%20object%20drift/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51839618408)
+theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/cellucid,3bd339c6b174f7fd47a94ebe1016d3ee1c2f96f2,"Web app: only what today's app uses, and browser tests whose polls ask again",[![](https://github.com/theislab/cellucid/workflows/Deploy%20app.cellucid.com/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51943058850) [![](https://github.com/theislab/cellucid/workflows/Web%20app%20tests/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51898525972)
 theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/cellucid,6b24802d203e1260c6aec9050cb70ace9fee4a07,Fix,[![](https://github.com/theislab/cellucid/workflows/GL%20probe/badge.svg)](https://github.com/theislab/cellucid/actions/runs/39646038155)
-theislab,cellucid,theislab/cellucid,10,0,0,0,FALSE,https://github.com/theislab/cellucid,d2b52927eed1a98a0819753dd574116c48a776af,"Web app: a new logo, a theme that follows the computer, and presses that always act
-
-- The logo is a coral cell with light on it and the name in rounded letters, every size
-  of it made from one source (assets/brand/logo.json).
-- Theme has a third choice, System. Light stays the default, and opening a session no
-  longer changes the theme of the next visits.
-- A press acts on what was pressed also where words, lists, the analyses' forms or the
-  sidebar's end changed under it meanwhile; a typed value or a chosen share of genes stays.
-- Enter waits until the common names of genes are read, in every place that takes a gene:
-  CD20 could take CD207.
-- What the browser's storage does not answer is said as such, to a person and to an agent,
-  and never taken for a no. A dataset read for every cell opens so again.
-- A canceled export writes no file. In Safari, Back loads the page anew without an error.
-- Cells without a value on a tissue's image have the gray made from that image.
-- Browser tests: a press waits until what it is on stands, and what is read is waited for.",[![](https://github.com/theislab/cellucid/workflows/Deploy%20www.cellucid.com/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51779948859) [![](https://github.com/theislab/cellucid/workflows/R%20object%20drift/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51772226630) [![](https://github.com/theislab/cellucid/workflows/Web%20app%20tests/badge.svg)](https://github.com/theislab/cellucid/actions/runs/51772226634)
-theislab,cellucid-annotation,theislab/cellucid-annotation,0,0,0,0,FALSE,https://github.com/theislab/cellucid-annotation,3504db3cefbec8c4dbde7e470c8ceac0b8e412bc,"README and contributing guide of 0.9.9: what a consensus is, and the library among the repositories
-
-Also a time limit on every job of the CI, and Helmholtz Munich as the
-publisher in the citation.",[![](https://github.com/theislab/cellucid-annotation/workflows/Template%20Tests/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/51516308509) [![](https://github.com/theislab/cellucid-annotation/workflows/Validate%20Annotation%20Files/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/51516308504)
-theislab,cellucid-datasets,theislab/cellucid-datasets,0,0,0,0,FALSE,https://github.com/theislab/cellucid-datasets,1c598f5d0cf98a4cad237088d4f83e96c951f10a,"Cellucid sample datasets: Cellucid-ready AnnData Zarr stores, the 10k PBMC counts, their catalog, session presets and build scripts",[![](https://github.com/theislab/cellucid-datasets/workflows/Dataset%20contracts/badge.svg)](https://github.com/theislab/cellucid-datasets/actions/runs/51645561792)
+theislab,cellucid-annotation,theislab/cellucid-annotation,0,0,0,0,FALSE,https://github.com/theislab/cellucid-annotation,084d712603368afbc1b05cf3b023597034f022f8,Tests and pages: only what the template does today,[![](https://github.com/theislab/cellucid-annotation/workflows/Template%20Tests/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/51898498242) [![](https://github.com/theislab/cellucid-annotation/workflows/Validate%20Annotation%20Files/badge.svg)](https://github.com/theislab/cellucid-annotation/actions/runs/51898498179)
+theislab,cellucid-datasets,theislab/cellucid-datasets,0,0,0,0,FALSE,https://github.com/theislab/cellucid-datasets,733df4671e1f753b97fe9e37e93333182ee58f9e,"Cellucid sample datasets: Cellucid-ready AnnData Zarr stores, the 10k PBMC counts, their catalog, session presets and build scripts",[![](https://github.com/theislab/cellucid-datasets/workflows/Dataset%20contracts/badge.svg)](https://github.com/theislab/cellucid-datasets/actions/runs/51898495579)
 theislab,cellucid-demo-custom-datasets,theislab/cellucid-demo-custom-datasets,0,0,0,0,FALSE,https://github.com/theislab/cellucid-demo-custom-datasets,NA,NA,NA
-theislab,cellucid-library,theislab/cellucid-library,0,0,0,0,FALSE,https://github.com/theislab/cellucid-library,cd05972609efbdc8719c5bcd44c04bba370f62df,Gene positions: where each human and mouse gene lies on its chromosome,[![](https://github.com/theislab/cellucid-library/workflows/Rebuild%20from%20the%20sources/badge.svg)](https://github.com/theislab/cellucid-library/actions/runs/51416871072)
-theislab,cellucid-library,theislab/cellucid-library,0,0,0,0,FALSE,https://github.com/theislab/cellucid-library,da0402ebe08239eb5e3bd05842d038ba9e53263f,"Gene sets, networks, cell type models, ligand and receptor pairs, gene names, common names, positions and orthologs
-
-The reference data the methods of the web app read, each entry with its
-licence, its citation and the script that makes it, and the catalog the web
-app opens them by.",[![](https://github.com/theislab/cellucid-library/workflows/Library%20contracts/badge.svg)](https://github.com/theislab/cellucid-library/actions/runs/51516368708)
+theislab,cellucid-library,theislab/cellucid-library,0,0,0,0,FALSE,https://github.com/theislab/cellucid-library,fe9c012ae5de19ac910fdf5be510b62f856eae9d,README: common names stand with the gene names,[![](https://github.com/theislab/cellucid-library/workflows/Rebuild%20from%20the%20sources/badge.svg)](https://github.com/theislab/cellucid-library/actions/runs/51898128095) [![](https://github.com/theislab/cellucid-library/workflows/Library%20contracts/badge.svg)](https://github.com/theislab/cellucid-library/actions/runs/51898128035)
 theislab,cellucid-plugin,theislab/cellucid-plugin,0,0,0,0,FALSE,https://github.com/theislab/cellucid-plugin,NA,NA,NA
+theislab,cellucid-python,theislab/cellucid-python,4,0,1,1,FALSE,https://github.com/theislab/cellucid-python,07e380ce46563f3f3da86f14789155f9221b2e81,Documentation holds the decisions in force; an embedding stored as a data frame can start the viewer,[![](https://github.com/theislab/cellucid-python/workflows/Docs%20Check/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51898511483) [![](https://github.com/theislab/cellucid-python/workflows/Read%20the%20Docs%20Trigger/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51898511491) [![](https://github.com/theislab/cellucid-python/workflows/Python%20package/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51898511431)
 theislab,cellucid-python,theislab/cellucid-python,4,0,1,1,FALSE,https://github.com/theislab/cellucid-python,6501e3769ce27f3397c1e1e6b95332a2725d0798,Update,[![](https://github.com/theislab/cellucid-python/workflows/Publish%20to%20PyPI/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/41350467816)
-theislab,cellucid-python,theislab/cellucid-python,4,0,1,1,FALSE,https://github.com/theislab/cellucid-python,7b9632b1a271723488a9678b4c83ac890f588cdb,Tests: a start's clock goes only while the line stands still,[![](https://github.com/theislab/cellucid-python/workflows/Docs%20Check/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51777846275) [![](https://github.com/theislab/cellucid-python/workflows/Read%20the%20Docs%20Trigger/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51777846319) [![](https://github.com/theislab/cellucid-python/workflows/Python%20package/badge.svg)](https://github.com/theislab/cellucid-python/actions/runs/51777846305)
-theislab,cellucid-r,theislab/cellucid-r,1,0,0,0,FALSE,https://github.com/theislab/cellucid-r,8f8e421d4d54a788094f4d546d27b6bb54d28d13,"Layout: the theme can follow the computer, and the site shows the new logo
+theislab,cellucid-r,theislab/cellucid-r,1,0,0,0,FALSE,https://github.com/theislab/cellucid-r,a944b0770fa69f0415b68779f8e2eab224a5fb80,R package: only the functions the package calls,[![](https://github.com/theislab/cellucid-r/workflows/R-CMD-check/badge.svg)](https://github.com/theislab/cellucid-r/actions/runs/51898515345) [![](https://github.com/theislab/cellucid-r/workflows/pkgdown/badge.svg)](https://github.com/theislab/cellucid-r/actions/runs/51898515374)
+theislab,cellucid-website,theislab/cellucid-website,1,0,0,0,FALSE,https://github.com/theislab/cellucid-website,7688b1000bd5dfb7def8731c4dc0c01b5d180c90,"CI: a checkout that gets no connection is asked once more
 
-cellucid_layout_theme_set() takes ""system"", and cellucid_layout_get() says the theme chosen
-and the one shown.
-The test suite ends with each file's clock and processor time, and its stand-in for a web
-site asks for no name.",[![](https://github.com/theislab/cellucid-r/workflows/R-CMD-check/badge.svg)](https://github.com/theislab/cellucid-r/actions/runs/51772192391) [![](https://github.com/theislab/cellucid-r/workflows/pkgdown/badge.svg)](https://github.com/theislab/cellucid-r/actions/runs/51772192321)
+- Git has no limit for a connection that never comes about, and waits five minutes. The
+  first try of every checkout has a limit of its own, and the step after it asks for the
+  same where the first failed.",[![](https://github.com/theislab/cellucid-website/workflows/www.cellucid.com/badge.svg)](https://github.com/theislab/cellucid-website/actions/runs/51839613955)
 theislab,chem-perturbridge_lpm,theislab/chem-perturbridge_lpm,1,0,0,0,FALSE,https://github.com/theislab/chem-perturbridge_lpm,NA,NA,NA
 theislab,chemCPA,theislab/chemCPA,166,2,8,37,FALSE,https://github.com/theislab/chemCPA,NA,NA,NA
 theislab,chimera,theislab/chimera,9,0,0,0,FALSE,https://github.com/theislab/chimera,NA,NA,NA
@@ -231,7 +214,7 @@ theislab,gastrulation_analysis,theislab/gastrulation_analysis,10,2,0,1,FALSE,htt
 theislab,geome,theislab/geome,17,1,9,5,FALSE,https://github.com/theislab/geome,698d36d1beaa83d62574e26b86a3dff0f175ddb9,"Merge pull request #70 from theislab/dependabot/github_actions/actions-deps-2514a98571
 
 Bump astral-sh/setup-uv from 9.0.0 to 10.0.1 in the actions-deps group",[![](https://github.com/theislab/geome/workflows/Check%20Build/badge.svg)](https://github.com/theislab/geome/actions/runs/32635909908) [![](https://github.com/theislab/geome/workflows/Test/badge.svg)](https://github.com/theislab/geome/actions/runs/49469113035)
-theislab,gh-dashboard,theislab/gh-dashboard,8,1,1,0,FALSE,https://github.com/theislab/gh-dashboard,1497d2de7f07fdee32a105f1811dd02758d8a375,[status] 2026-12-24 12:10:23 UTC,[![](https://github.com/theislab/gh-dashboard/workflows/Render%20Status/badge.svg)](https://github.com/theislab/gh-dashboard/actions/runs/51781984785)
+theislab,gh-dashboard,theislab/gh-dashboard,8,1,1,0,FALSE,https://github.com/theislab/gh-dashboard,6ba9f41a62047e07e0c5c2d80808c7eb631b0ce3,[status] 2026-12-25 12:10:50 UTC,[![](https://github.com/theislab/gh-dashboard/workflows/Render%20Status/badge.svg)](https://github.com/theislab/gh-dashboard/actions/runs/51944849166)
 theislab,graph_abstraction,theislab/graph_abstraction,27,2,0,10,FALSE,https://github.com/theislab/graph_abstraction,NA,NA,NA
 theislab,graphcompass,theislab/graphcompass,39,1,5,2,FALSE,https://github.com/theislab/graphcompass,NA,NA,NA
 theislab,greatpy,theislab/greatpy,17,2,5,2,FALSE,https://github.com/theislab/greatpy,NA,NA,NA
@@ -254,7 +237,7 @@ theislab,idtrack-reproducibility,theislab/idtrack-reproducibility,0,0,0,0,FALSE,
 theislab,idtrack-web,theislab/idtrack-web,0,0,0,0,FALSE,https://github.com/theislab/idtrack-web,3cba78283db1cc546d85785ff33177fabf16ae8b,Wrap a comment of the page's policy,[![](https://github.com/theislab/idtrack-web/workflows/api/badge.svg)](https://github.com/theislab/idtrack-web/actions/runs/51662690401) [![](https://github.com/theislab/idtrack-web/workflows/web/badge.svg)](https://github.com/theislab/idtrack-web/actions/runs/51662690345)
 theislab,idtrack-web,theislab/idtrack-web,0,0,0,0,FALSE,https://github.com/theislab/idtrack-web,cbfd7ecb3bd7094b3f58dcf6da49cc80c268b865,"IDTrack web app 0.2.0
 
-The API and the pages of idtrack.app, which show what the IDTrack package computes: converting one identifier, a list or several lists, and exploring genes, names, organisms and how IDs change.",[![](https://github.com/theislab/idtrack-web/workflows/site/badge.svg)](https://github.com/theislab/idtrack-web/actions/runs/51780641738)
+The API and the pages of idtrack.app, which show what the IDTrack package computes: converting one identifier, a list or several lists, and exploring genes, names, organisms and how IDs change.",[![](https://github.com/theislab/idtrack-web/workflows/site/badge.svg)](https://github.com/theislab/idtrack-web/actions/runs/51943804470)
 theislab,ifcseq,theislab/ifcseq,1,1,0,1,FALSE,https://github.com/theislab/ifcseq,NA,NA,NA
 theislab,imseq-analysis,theislab/imseq-analysis,0,0,0,0,FALSE,https://github.com/theislab/imseq-analysis,NA,NA,NA
 theislab,inVAE,theislab/inVAE,20,2,1,3,FALSE,https://github.com/theislab/inVAE,NA,NA,NA
@@ -405,7 +388,7 @@ theislab,sckitflow,theislab/sckitflow,9,0,19,2,FALSE,https://github.com/theislab
 Refactoring probability paths.",[![](https://github.com/theislab/sckitflow/workflows/Check%20Build/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039476) [![](https://github.com/theislab/sckitflow/workflows/Lint/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039517) [![](https://github.com/theislab/sckitflow/workflows/Notebooks/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039453) [![](https://github.com/theislab/sckitflow/workflows/Test%20(slow)/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039373) [![](https://github.com/theislab/sckitflow/workflows/Test/badge.svg)](https://github.com/theislab/sckitflow/actions/runs/40598039536)
 theislab,scproto,theislab/scproto,4,2,0,1,FALSE,https://github.com/theislab/scproto,NA,NA,NA
 theislab,sctram,theislab/sctram,4,1,0,1,FALSE,https://github.com/theislab/sctram,NA,NA,NA
-theislab,scvelo,theislab/scvelo,519,12,88,122,FALSE,https://github.com/theislab/scvelo,NA,NA,NA
+theislab,scvelo,theislab/scvelo,519,12,89,122,FALSE,https://github.com/theislab/scvelo,NA,NA,NA
 theislab,scvelo_notebooks,theislab/scvelo_notebooks,37,0,5,12,FALSE,https://github.com/theislab/scvelo_notebooks,NA,NA,NA
 theislab,sfaira,theislab/sfaira,135,6,167,11,FALSE,https://github.com/theislab/sfaira,NA,NA,NA
 theislab,sfaira-portal,theislab/sfaira-portal,0,2,2,0,FALSE,https://github.com/theislab/sfaira-portal,NA,NA,NA
@@ -413,7 +396,7 @@ theislab,sfaira-site,theislab/sfaira-site,0,1,0,0,FALSE,https://github.com/theis
 theislab,sfaira_benchmarks,theislab/sfaira_benchmarks,0,1,0,0,FALSE,https://github.com/theislab/sfaira_benchmarks,NA,NA,NA
 theislab,sfaira_extension,theislab/sfaira_extension,0,1,1,0,FALSE,https://github.com/theislab/sfaira_extension,NA,NA,NA
 theislab,sfaira_tutorials,theislab/sfaira_tutorials,6,2,4,2,FALSE,https://github.com/theislab/sfaira_tutorials,NA,NA,NA
-theislab,single-cell-best-practices,theislab/single-cell-best-practices,1313,20,4,283,FALSE,https://github.com/theislab/single-cell-best-practices,b95e5f555b0d73f27ee09b0469d2a17eb0d27ced,"Upgrade jupyter-book to 2.1.7 for the v2 MyST book theme (#524)
+theislab,single-cell-best-practices,theislab/single-cell-best-practices,1314,20,4,283,FALSE,https://github.com/theislab/single-cell-best-practices,b95e5f555b0d73f27ee09b0469d2a17eb0d27ced,"Upgrade jupyter-book to 2.1.7 for the v2 MyST book theme (#524)
 
 * Upgrade jupyter-book to 2.1.7 for the v2 MyST book theme
 
